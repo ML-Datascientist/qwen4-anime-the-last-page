@@ -49,13 +49,5 @@ Lock a single normalized 3D light travel vector `SUN_DIR` pointing from the sky 
 
 1. Compile-check (`python3 -m py_compile paint_scene.py`) and render at full `2048 x 1152` resolution in under 60 seconds on CPU using vectorized NumPy/OpenCV passes.
 2. Export the full frame alongside three `1:1` (`600 x 450`) actual-pixel crops covering the primary light aperture, a reflective or textured midground surface, and foreground hero props.
-3. Inspect the full frame and all three `1:1` crops visually for synthetic noise striping, symmetric tunnel framing, ungrounded floating geometry, flat vector fills, washed-out corners, or mismatched shadow angles; fix any failing camera, geometry, brushwork, or lighting pass and re-render before shipping. [swarm](slashCommand;swarm)
+3. Inspect the full frame and all three `1:1` crops visually for synthetic noise striping, symmetric tunnel framing, ungrounded floating geometry, flat vector fills, washed-out corners, or mismatched shadow angles; fix any failing camera, geometry, brushwork, or lighting pass and re-render before shipping.
 ````
-
-## 2. Mid-run
-
-> name of model should be opus 5.6 and do not use previous work
-
-## 3. After delivery
-
-> record a video in full quality 16:9
